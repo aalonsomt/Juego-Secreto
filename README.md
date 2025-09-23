@@ -27,20 +27,5 @@ Puedes probar una demo en vivo aquí:
 
 ---
 
-## 📁 Estructura del repositorio
 
-```text
-/
-├── index.html          # Página principal del juego
-├── css/                # Archivos de estilos (CSS)
-│   └── styles.css
-├── js/                 # Archivos de script de interacción
-│   └── script.js
-├── imgs/               # Imágenes usadas en los retos
-│   └── imagen1.png
-├── README.md           # Este archivo de documentación
-└── /otros recursos      # (fonts, assets, etc.)
-
-git clone https://github.com/aalonsomt/Juego-Secreto.git
-cd Juego-Secreto
 
